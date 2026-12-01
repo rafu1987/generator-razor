@@ -33,7 +33,7 @@
     "chalk": "^6.0.0",
     "fs-extra": "^11.4.0",
     "mysql2": "^3.23.1",
-    "tar": "^7.5.22",
+    "tar": "^8.0.0",
     "yeoman-generator": "^10.2.1"
   },
   "overrides": {
