@@ -4,7 +4,7 @@ return [
     'BE' => [
         'debug' => false,
         'explicitADmode' => 'explicitAllow',
-								'fileadminDir' => 'fileadmin/user_upload/',
+								'fileadminDir' => 'fileadmin/',
         'installToolPassword' => '###PASS###',
 								'lockSSL' => true,
         'passwordHashing' => [
