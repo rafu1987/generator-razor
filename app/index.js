@@ -278,6 +278,7 @@ export default class extends Generator {
       default: false,
       store: true
     }, {
+      when: answers => answers.English === true,
       type: 'select',
       name: 'EnglishDefault',
       message: 'Set English as default language?',
@@ -291,6 +292,7 @@ export default class extends Generator {
       default: false,
       store: true
     }, {
+      when: answers => answers.English === true,
       type: 'select',
       name: 'SwitchFreeMode',
       message: 'Switch connected mode to free mode?',
@@ -1526,8 +1528,8 @@ export default class extends Generator {
       user: this.props.User,
       adminEmail: this.props.AdminEmail,
       english: this.props.English,
-      englishDefault: this.props.EnglishDefault,
-      switchFreeMode: this.props.SwitchFreeMode,
+      englishDefault: this.props.English === true && this.props.EnglishDefault === true,
+      switchFreeMode: this.props.English === true && this.props.SwitchFreeMode === true,
       author: this.props.Author,
       email: this.props.Email,
       website: this.props.Website,
